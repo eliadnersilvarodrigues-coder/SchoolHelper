@@ -1,0 +1,21 @@
+{
+  "short_name": "SchoolHelper",
+  "name": "SchoolHelper Gerenciador de Tarefas",
+  "description": "O SchoolHelper é um projeto feito para ajudar estudantes a organizar suas tarefas. Ele fornece uma interface simples para adicionar, visualizar e excluir trabalhos e atividades escolares, evitando que os alunos percam o controle dos prazos.",
+  "icons": [
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/drive_2020q4_48dp.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://www.gstatic.com/images/branding/product/1x/drive_2020q4_48dp.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#f8fafc"
+}

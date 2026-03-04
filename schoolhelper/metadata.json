@@ -1,0 +1,5 @@
+{
+  "name": "SchoolHelper",
+  "description": "O SchoolHelper é um projeto feito para ajudar estudantes a organizar suas tarefas. Ele fornece uma interface simples para adicionar, visualizar e excluir trabalhos e atividades escolares, evitando que os alunos percam o controle dos prazos.",
+  "requestFramePermissions": []
+}
